@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Auto Fare Cards</title>
+
+<!-- Poppins Font -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+
+<style>
+* {
+  font-family: 'Poppins', sans-serif;
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #f7f7f7;
+  padding: 20px;
+}
+
+.container {
+  max-width: 420px;
+  margin: auto;
+  display: grid;
+  gap: 18px;
+}
+
+.card {
+  background: #ffffff;
+  border-radius: 18px;
+  padding: 20px;
+  box-shadow: 0 12px 28px rgba(0,0,0,0.12);
+}
+
+.card-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.badge {
+  background: #00b386;
+  color: #fff;
+  font-size: 11px;
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-weight: 500;
+}
+
+.title {
+  font-size: 18px;
+  font-weight: 600;
+  color: #111;
+}
+
+.fare-row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.label {
+  font-size: 13px;
+  color: #666;
+}
+
+.value {
+  font-size: 14px;
+  font-weight: 500;
+  color: #111;
+}
+
+.note {
+  margin-top: 14px;
+  font-size: 12px;
+  color: #067a5f;
+  background: #f0fff9;
+  padding: 10px;
+  border-radius: 12px;
+  text-align: center;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+  <!-- EV Auto Card -->
+  <div class="card">
+    <div class="card-header">
+      <div class="title">EV Auto</div>
+      <div class="badge">Electric</div>
+    </div>
+
+    <div class="fare-row">
+      <div class="label">Minimum Charge</div>
+      <div class="value">₹55 – ₹65</div>
+    </div>
+
+    <div class="fare-row">
+      <div class="label">Distance Covered</div>
+      <div class="value">First 1.5 km</div>
+    </div>
+
+    <div class="fare-row">
+      <div class="label">After 1.5 km</div>
+      <div class="value">₹14 – ₹16 / km</div>
+    </div>
+
+    <div class="note">
+      Fare may vary based on demand and location
+    </div>
+  </div>
+
+  <!-- Auto+ Card -->
+  <div class="card">
+    <div class="card-header">
+      <div class="title">Auto+</div>
+      <div class="badge">Premium</div>
+    </div>
+
+    <div class="fare-row">
+      <div class="label">Minimum Charge</div>
+      <div class="value">₹60</div>
+    </div>
+
+    <div class="fare-row">
+      <div class="label">Distance Covered</div>
+      <div class="value">First 1.5 km</div>
+    </div>
+
+    <div class="fare-row">
+      <div class="label">After 1.5 km</div>
+      <div class="value">₹15 – ₹17 / km</div>
+    </div>
+
+    <div class="note">
+      Final fare depends on trip distance and traffic
+    </div>
+  </div>
+
+</div>
+
+</body>
+</html>
